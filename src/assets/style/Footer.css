@@ -1,0 +1,119 @@
+.epic-footer {
+    background-color: #0f172a;
+    color: #94a3b8;
+    padding: 5rem 0 2rem 0;
+    border-top: 1px solid #1e293b;
+    overflow: hidden;
+}
+.epic-footer .footer-brand {
+    font-size: 1.85rem;
+    font-weight: 900;
+    color: #ffffff;
+    letter-spacing: -1px;
+    text-transform: uppercase;
+    margin-bottom: 0.75rem;
+}
+.epic-footer .footer-tagline {
+    font-size: 0.95rem;
+    line-height: 1.6;
+    max-width: 440px;
+    margin-bottom: 0;
+}
+.epic-footer .footer-newsletter h5 {
+  font-size: 0.85rem;
+  font-weight: 800;
+  color: #f1f5f9;
+  letter-spacing: 1px;
+  margin-bottom: 1rem;
+}
+.epic-footer .footer-input {
+  background-color: #1e293b;
+  border: 1px solid #334155;
+  color: #ffffff;
+  padding: 0.65rem 1.15rem;
+  border-radius: 10px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+.epic-footer .footer-btn {
+  background-color: #2563eb;
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 0.88rem;
+  padding: 0.65rem 1.5rem;
+  border-radius: 10px;
+  transition: all 0.2s ease;
+}
+.epic-footer .footer-btn:hover {
+  background-color: #1d4ed8;
+  color: #ffffff;
+  transform: translateY(-1px);
+}
+.epic-footer .footer-divider {
+  border-top: 1px solid #1e293b;
+  opacity: 1;
+  margin: 1.5rem 0;
+}
+.epic-footer .links-header {
+  font-size: 0.8rem;
+  font-weight: 800;
+  color: #f8fafc;
+  letter-spacing: 1px;
+  margin-bottom: 1.25rem;
+  text-transform: uppercase;
+}
+.epic-footer .footer-links-list {
+  list-style: none;
+  padding-left: 0;
+  margin-bottom: 0;
+}
+.epic-footer .footer-links-list li {
+  margin-bottom: 0.65rem;
+}
+.epic-footer .f-text {
+  color: #94a3b8;
+  font-size: 0.92rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+.epic-footer .f-text:hover {
+  color: #2563eb;
+  padding-left: 4px; 
+}
+.epic-footer .social-description {
+  font-size: 0.88rem;
+  line-height: 1.5;
+  color: #94a3b8;
+  margin-bottom: 1.25rem;
+}
+.epic-footer .social-icon-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  background-color: #1e293b;
+  color: #f1f5f9;
+  border-radius: 10px;
+  font-size: 1.1rem;
+  transition: all 0.25s;
+  text-decoration: none;
+}
+.epic-footer .social-icon-link:hover {
+  background-color: #2563eb;
+  color: #ffffff;
+  transform: translateY(-4px);
+}
+.epic-footer .footer-bottom {
+  border-top: 1px solid #1e293b;
+  margin-top: 2.5rem;
+}
+.epic-footer .copyright-text {
+  font-size: 0.82rem;
+  color: #64748b;
+  font-weight: 500;
+  margin-bottom: 0;
+}
+

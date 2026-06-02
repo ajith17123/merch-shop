@@ -1,0 +1,176 @@
+.epic-about-sec {
+  background-color: #f8fafc; 
+  color: #334155;
+  font-family: system-ui, -apple-system, sans-serif;
+  overflow: hidden;
+}
+.about-hero-banner {
+  background-color: #0f172a; 
+  padding: 5.5rem 0;
+  color: #ffffff;
+  border-bottom: 4px solid #2563eb;
+}
+.epic-about-sec .about-badge {
+  background-color: rgba(37, 99, 235, 0.15);
+  border: 1px solid #2563eb;
+  color: #3b82f6;
+  font-weight: 800;
+  font-size: 0.78rem;
+  padding: 0.4rem 1.15rem;
+  border-radius: 50px;
+  letter-spacing: 2px;
+  display: inline-block;
+  margin-bottom: 1.5rem;
+}
+.epic-about-sec .about-main-title {
+  font-size: 2.85rem;
+  font-weight: 900;
+  letter-spacing: -1.5px;
+  margin-bottom: 1rem;
+}
+.epic-about-sec .about-main-title span {
+  color: #2563eb;
+}
+.epic-about-sec .about-subtitle {
+  font-size: 1.15rem;
+  color: #94a3b8;
+  max-width: 600px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+.epic-about-sec .section-sub-heading {
+  font-size: 1.45rem;
+  font-weight: 900;
+  color: #0f172a;
+  letter-spacing: -0.5px;
+  margin-bottom: 1.25rem;
+}
+.epic-about-sec .about-para {
+  font-size: 1rem;
+  line-height: 1.7;
+  color: #475569;
+  margin-bottom: 1.15rem;
+  text-align: justify;
+}
+.about-img-frame {
+  background-color: #1e293b;
+  border-radius: 20px;
+  overflow: hidden;
+  border: 1px solid #e2e8f0;
+  display: flex;
+}
+.about-img-frame img {
+  width: 100%;
+  height: 350px;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+.about-img-frame:hover img {
+  transform: scale(1.03);
+}
+.epic-about-sec .about-divider {
+  border-top: 1px solid #cbd5e1;
+  opacity: 0.6;
+}
+
+.metric-tile {
+  background-color: #ffffff;
+  padding: 2rem 1.5rem;
+  border-radius: 16px;
+  border: 1px solid #e2e8f0;
+  transition: transform 0.2s;
+}
+.metric-tile:hover {
+  transform: translateY(-5px);
+}
+.metric-num {
+  font-size: 2.25rem;
+  font-weight: 900;
+  color: #2563eb;
+  margin-bottom: 0.35rem;
+}
+.metric-lbl {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: #64748b;
+  margin-bottom: 0;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.get-sec {
+  background-color: #ffffff; 
+  border-top: 1px solid #e2e8f0;
+}
+.get-sec .sec-title {
+  font-size: 2rem;
+  font-weight: 900;
+  color: #0f172a;
+  letter-spacing: -1px;
+  text-transform: uppercase;
+}
+.contact-info-card {
+  background-color: #f8fafc;
+  padding: 1.5rem;
+  border-radius: 14px;
+  border: 1px solid #e2e8f0;
+  transition: transform 0.2s ease;
+}
+.contact-info-card:hover {
+  transform: translateX(5px);
+}
+.contact-info-card .info-text h5 {
+  font-size: 0.85rem;
+  font-weight: 800;
+  color: #0f172a;
+  letter-spacing: 0.5px;
+  margin-bottom: 0.25rem;
+}
+.contact-info-card .info-text p {
+  font-size: 0.92rem;
+  color: #64748b;
+  margin-bottom: 0;
+  font-weight: 500;
+}
+.contact-form-box {
+  background-color: #f8fafc;
+  border: 1px solid #e2e8f0;
+  padding: 2.25rem;
+  border-radius: 16px;
+}
+.contact-form-box .form-label {
+  font-size: 0.78rem;
+  font-weight: 800;
+  color: #475569;
+  letter-spacing: 0.5px;
+}
+.contact-form-box .contact-input {
+  background-color: #ffffff;
+  border: 1px solid #cbd5e1;
+  color: #0f172a;
+  border-radius: 8px;
+  padding: 0.6rem 1rem;
+  font-size: 0.92rem;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+.contact-form-box .btn.contact {
+  background-color: #0f172a;
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 0.9rem;
+  padding: 0.75rem;
+  border-radius: 8px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  transition: all 0.2s ease;
+}
+.contact-form-box .btn.contact:hover {
+  background-color: #2563eb;
+  color: #ffffff;
+  transform: translateY(-1px);
+}
+
+
+
+
